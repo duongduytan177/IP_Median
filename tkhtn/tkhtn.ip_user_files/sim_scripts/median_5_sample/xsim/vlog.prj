@@ -1,0 +1,9 @@
+verilog xil_defaultlib --include "../../../../tkhtn.gen/sources_1/bd/median_5_sample/ipshared/7698" --include "../../../../tkhtn.gen/sources_1/bd/median_5_sample/ipshared/ec67/hdl" \
+"../../../bd/median_5_sample/ip/median_5_sample_lmb_bram_0/sim/median_5_sample_lmb_bram_0.v" \
+"../../../bd/median_5_sample/ip/median_5_sample_clk_wiz_1_0/median_5_sample_clk_wiz_1_0_clk_wiz.v" \
+"../../../bd/median_5_sample/ip/median_5_sample_clk_wiz_1_0/median_5_sample_clk_wiz_1_0.v" \
+"../../../bd/median_5_sample/ip/median_5_sample_xbar_0/sim/median_5_sample_xbar_0.v" \
+
+verilog xil_defaultlib "glbl.v"
+
+nosort

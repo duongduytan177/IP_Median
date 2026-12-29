@@ -1,0 +1,409 @@
+
+*** Running vivado
+    with args -log median_5_sample_wrapper.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source median_5_sample_wrapper.tcl
+
+
+
+****** Vivado v2022.2 (64-bit)
+  **** SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+  **** IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+source median_5_sample_wrapper.tcl -notrace
+create_project: Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 409.750 ; gain = 77.531
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'd:/Xilinx/prj/ip_repo/median_ip_1_0'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Xilinx/Vivado/2022.2/data/ip'.
+Command: read_checkpoint -auto_incremental -incremental D:/Xilinx/prj/tkhtn/tkhtn.srcs/utils_1/imports/synth_1/median_5_sample_wrapper.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from D:/Xilinx/prj/tkhtn/tkhtn.srcs/utils_1/imports/synth_1/median_5_sample_wrapper.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top median_5_sample_wrapper -part xc7a35ticsg324-1L
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35ti'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35ti'
+INFO: [Device 21-403] Loading part xc7a35ticsg324-1L
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 19472
+INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [D:/Xilinx/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 1255.688 ; gain = 408.016
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'median_5_sample_wrapper' [D:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/hdl/median_5_sample_wrapper.vhd:29]
+INFO: [Synth 8-3491] module 'median_5_sample' declared at 'd:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/synth/median_5_sample.vhd:2294' bound to instance 'median_5_sample_i' of component 'median_5_sample' [D:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/hdl/median_5_sample_wrapper.vhd:45]
+INFO: [Synth 8-638] synthesizing module 'median_5_sample' [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/synth/median_5_sample.vhd:2313]
+INFO: [Synth 8-3491] module 'median_5_sample_axi_gpio_0_0' declared at 'D:/Xilinx/prj/tkhtn/tkhtn.runs/synth_1/.Xil/Vivado-11420-LAPTOP-9O4O85SS/realtime/median_5_sample_axi_gpio_0_0_stub.vhdl:5' bound to instance 'axi_gpio_0' of component 'median_5_sample_axi_gpio_0_0' [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/synth/median_5_sample.vhd:2780]
+INFO: [Synth 8-638] synthesizing module 'median_5_sample_axi_gpio_0_0' [D:/Xilinx/prj/tkhtn/tkhtn.runs/synth_1/.Xil/Vivado-11420-LAPTOP-9O4O85SS/realtime/median_5_sample_axi_gpio_0_0_stub.vhdl:32]
+INFO: [Synth 8-3491] module 'median_5_sample_axi_gpio_1_0' declared at 'D:/Xilinx/prj/tkhtn/tkhtn.runs/synth_1/.Xil/Vivado-11420-LAPTOP-9O4O85SS/realtime/median_5_sample_axi_gpio_1_0_stub.vhdl:5' bound to instance 'axi_gpio_1' of component 'median_5_sample_axi_gpio_1_0' [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/synth/median_5_sample.vhd:2804]
+INFO: [Synth 8-638] synthesizing module 'median_5_sample_axi_gpio_1_0' [D:/Xilinx/prj/tkhtn/tkhtn.runs/synth_1/.Xil/Vivado-11420-LAPTOP-9O4O85SS/realtime/median_5_sample_axi_gpio_1_0_stub.vhdl:32]
+INFO: [Synth 8-3491] module 'median_5_sample_axi_timer_0_0' declared at 'D:/Xilinx/prj/tkhtn/tkhtn.runs/synth_1/.Xil/Vivado-11420-LAPTOP-9O4O85SS/realtime/median_5_sample_axi_timer_0_0_stub.vhdl:5' bound to instance 'axi_timer_0' of component 'median_5_sample_axi_timer_0_0' [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/synth/median_5_sample.vhd:2828]
+INFO: [Synth 8-638] synthesizing module 'median_5_sample_axi_timer_0_0' [D:/Xilinx/prj/tkhtn/tkhtn.runs/synth_1/.Xil/Vivado-11420-LAPTOP-9O4O85SS/realtime/median_5_sample_axi_timer_0_0_stub.vhdl:37]
+INFO: [Synth 8-3491] module 'median_5_sample_axi_uartlite_0_0' declared at 'D:/Xilinx/prj/tkhtn/tkhtn.runs/synth_1/.Xil/Vivado-11420-LAPTOP-9O4O85SS/realtime/median_5_sample_axi_uartlite_0_0_stub.vhdl:5' bound to instance 'axi_uartlite_0' of component 'median_5_sample_axi_uartlite_0_0' [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/synth/median_5_sample.vhd:2857]
+INFO: [Synth 8-638] synthesizing module 'median_5_sample_axi_uartlite_0_0' [D:/Xilinx/prj/tkhtn/tkhtn.runs/synth_1/.Xil/Vivado-11420-LAPTOP-9O4O85SS/realtime/median_5_sample_axi_uartlite_0_0_stub.vhdl:33]
+INFO: [Synth 8-3491] module 'median_5_sample_clk_wiz_1_0' declared at 'D:/Xilinx/prj/tkhtn/tkhtn.runs/synth_1/.Xil/Vivado-11420-LAPTOP-9O4O85SS/realtime/median_5_sample_clk_wiz_1_0_stub.vhdl:5' bound to instance 'clk_wiz_1' of component 'median_5_sample_clk_wiz_1_0' [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/synth/median_5_sample.vhd:2882]
+INFO: [Synth 8-638] synthesizing module 'median_5_sample_clk_wiz_1_0' [D:/Xilinx/prj/tkhtn/tkhtn.runs/synth_1/.Xil/Vivado-11420-LAPTOP-9O4O85SS/realtime/median_5_sample_clk_wiz_1_0_stub.vhdl:15]
+INFO: [Synth 8-3491] module 'median_5_sample_mdm_1_0' declared at 'D:/Xilinx/prj/tkhtn/tkhtn.runs/synth_1/.Xil/Vivado-11420-LAPTOP-9O4O85SS/realtime/median_5_sample_mdm_1_0_stub.vhdl:5' bound to instance 'mdm_1' of component 'median_5_sample_mdm_1_0' [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/synth/median_5_sample.vhd:2889]
+INFO: [Synth 8-638] synthesizing module 'median_5_sample_mdm_1_0' [D:/Xilinx/prj/tkhtn/tkhtn.runs/synth_1/.Xil/Vivado-11420-LAPTOP-9O4O85SS/realtime/median_5_sample_mdm_1_0_stub.vhdl:21]
+INFO: [Synth 8-3491] module 'median_5_sample_median_ip_0_0' declared at 'D:/Xilinx/prj/tkhtn/tkhtn.runs/synth_1/.Xil/Vivado-11420-LAPTOP-9O4O85SS/realtime/median_5_sample_median_ip_0_0_stub.vhdl:5' bound to instance 'median_ip_0' of component 'median_5_sample_median_ip_0_0' [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/synth/median_5_sample.vhd:2902]
+INFO: [Synth 8-638] synthesizing module 'median_5_sample_median_ip_0_0' [D:/Xilinx/prj/tkhtn/tkhtn.runs/synth_1/.Xil/Vivado-11420-LAPTOP-9O4O85SS/realtime/median_5_sample_median_ip_0_0_stub.vhdl:32]
+INFO: [Synth 8-3491] module 'median_5_sample_microblaze_0_0' declared at 'D:/Xilinx/prj/tkhtn/tkhtn.runs/synth_1/.Xil/Vivado-11420-LAPTOP-9O4O85SS/realtime/median_5_sample_microblaze_0_0_stub.vhdl:5' bound to instance 'microblaze_0' of component 'median_5_sample_microblaze_0_0' [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/synth/median_5_sample.vhd:2926]
+INFO: [Synth 8-638] synthesizing module 'median_5_sample_microblaze_0_0' [D:/Xilinx/prj/tkhtn/tkhtn.runs/synth_1/.Xil/Vivado-11420-LAPTOP-9O4O85SS/realtime/median_5_sample_microblaze_0_0_stub.vhdl:63]
+INFO: [Synth 8-638] synthesizing module 'median_5_sample_microblaze_0_axi_periph_0' [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/synth/median_5_sample.vhd:1443]
+INFO: [Synth 8-638] synthesizing module 'm00_couplers_imp_7VHJXV' [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/synth/median_5_sample.vhd:61]
+INFO: [Synth 8-256] done synthesizing module 'm00_couplers_imp_7VHJXV' (0#1) [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/synth/median_5_sample.vhd:61]
+INFO: [Synth 8-638] synthesizing module 'm01_couplers_imp_1FL2UYL' [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/synth/median_5_sample.vhd:168]
+INFO: [Synth 8-256] done synthesizing module 'm01_couplers_imp_1FL2UYL' (0#1) [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/synth/median_5_sample.vhd:168]
+INFO: [Synth 8-638] synthesizing module 'm02_couplers_imp_12UPHTA' [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/synth/median_5_sample.vhd:269]
+INFO: [Synth 8-256] done synthesizing module 'm02_couplers_imp_12UPHTA' (0#1) [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/synth/median_5_sample.vhd:269]
+INFO: [Synth 8-638] synthesizing module 'm03_couplers_imp_BJ14KG' [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/synth/median_5_sample.vhd:370]
+INFO: [Synth 8-256] done synthesizing module 'm03_couplers_imp_BJ14KG' (0#1) [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/synth/median_5_sample.vhd:370]
+INFO: [Synth 8-638] synthesizing module 'm04_couplers_imp_1SBZHZC' [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/synth/median_5_sample.vhd:471]
+INFO: [Synth 8-256] done synthesizing module 'm04_couplers_imp_1SBZHZC' (0#1) [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/synth/median_5_sample.vhd:471]
+INFO: [Synth 8-638] synthesizing module 'm05_couplers_imp_IEOAFA' [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/synth/median_5_sample.vhd:572]
+INFO: [Synth 8-256] done synthesizing module 'm05_couplers_imp_IEOAFA' (0#1) [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/synth/median_5_sample.vhd:572]
+INFO: [Synth 8-638] synthesizing module 's00_couplers_imp_GVDHRF' [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/synth/median_5_sample.vhd:1235]
+INFO: [Synth 8-256] done synthesizing module 's00_couplers_imp_GVDHRF' (0#1) [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/synth/median_5_sample.vhd:1235]
+INFO: [Synth 8-3491] module 'median_5_sample_xbar_0' declared at 'D:/Xilinx/prj/tkhtn/tkhtn.runs/synth_1/.Xil/Vivado-11420-LAPTOP-9O4O85SS/realtime/median_5_sample_xbar_0_stub.vhdl:5' bound to instance 'xbar' of component 'median_5_sample_xbar_0' [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/synth/median_5_sample.vhd:2159]
+INFO: [Synth 8-638] synthesizing module 'median_5_sample_xbar_0' [D:/Xilinx/prj/tkhtn/tkhtn.runs/synth_1/.Xil/Vivado-11420-LAPTOP-9O4O85SS/realtime/median_5_sample_xbar_0_stub.vhdl:51]
+INFO: [Synth 8-256] done synthesizing module 'median_5_sample_microblaze_0_axi_periph_0' (0#1) [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/synth/median_5_sample.vhd:1443]
+INFO: [Synth 8-638] synthesizing module 'microblaze_0_local_memory_imp_L77RAG' [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/synth/median_5_sample.vhd:656]
+INFO: [Synth 8-3491] module 'median_5_sample_dlmb_bram_if_cntlr_0' declared at 'D:/Xilinx/prj/tkhtn/tkhtn.runs/synth_1/.Xil/Vivado-11420-LAPTOP-9O4O85SS/realtime/median_5_sample_dlmb_bram_if_cntlr_0_stub.vhdl:5' bound to instance 'dlmb_bram_if_cntlr' of component 'median_5_sample_dlmb_bram_if_cntlr_0' [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/synth/median_5_sample.vhd:870]
+INFO: [Synth 8-638] synthesizing module 'median_5_sample_dlmb_bram_if_cntlr_0' [D:/Xilinx/prj/tkhtn/tkhtn.runs/synth_1/.Xil/Vivado-11420-LAPTOP-9O4O85SS/realtime/median_5_sample_dlmb_bram_if_cntlr_0_stub.vhdl:31]
+INFO: [Synth 8-3491] module 'median_5_sample_dlmb_v10_0' declared at 'D:/Xilinx/prj/tkhtn/tkhtn.runs/synth_1/.Xil/Vivado-11420-LAPTOP-9O4O85SS/realtime/median_5_sample_dlmb_v10_0_stub.vhdl:5' bound to instance 'dlmb_v10' of component 'median_5_sample_dlmb_v10_0' [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/synth/median_5_sample.vhd:924]
+INFO: [Synth 8-638] synthesizing module 'median_5_sample_dlmb_v10_0' [D:/Xilinx/prj/tkhtn/tkhtn.runs/synth_1/.Xil/Vivado-11420-LAPTOP-9O4O85SS/realtime/median_5_sample_dlmb_v10_0_stub.vhdl:36]
+INFO: [Synth 8-3491] module 'median_5_sample_ilmb_bram_if_cntlr_0' declared at 'D:/Xilinx/prj/tkhtn/tkhtn.runs/synth_1/.Xil/Vivado-11420-LAPTOP-9O4O85SS/realtime/median_5_sample_ilmb_bram_if_cntlr_0_stub.vhdl:5' bound to instance 'ilmb_bram_if_cntlr' of component 'median_5_sample_ilmb_bram_if_cntlr_0' [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/synth/median_5_sample.vhd:952]
+INFO: [Synth 8-638] synthesizing module 'median_5_sample_ilmb_bram_if_cntlr_0' [D:/Xilinx/prj/tkhtn/tkhtn.runs/synth_1/.Xil/Vivado-11420-LAPTOP-9O4O85SS/realtime/median_5_sample_ilmb_bram_if_cntlr_0_stub.vhdl:31]
+INFO: [Synth 8-3491] module 'median_5_sample_ilmb_v10_0' declared at 'D:/Xilinx/prj/tkhtn/tkhtn.runs/synth_1/.Xil/Vivado-11420-LAPTOP-9O4O85SS/realtime/median_5_sample_ilmb_v10_0_stub.vhdl:5' bound to instance 'ilmb_v10' of component 'median_5_sample_ilmb_v10_0' [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/synth/median_5_sample.vhd:1006]
+INFO: [Synth 8-638] synthesizing module 'median_5_sample_ilmb_v10_0' [D:/Xilinx/prj/tkhtn/tkhtn.runs/synth_1/.Xil/Vivado-11420-LAPTOP-9O4O85SS/realtime/median_5_sample_ilmb_v10_0_stub.vhdl:36]
+INFO: [Synth 8-3491] module 'median_5_sample_lmb_bram_0' declared at 'D:/Xilinx/prj/tkhtn/tkhtn.runs/synth_1/.Xil/Vivado-11420-LAPTOP-9O4O85SS/realtime/median_5_sample_lmb_bram_0_stub.vhdl:5' bound to instance 'lmb_bram' of component 'median_5_sample_lmb_bram_0' [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/synth/median_5_sample.vhd:1034]
+INFO: [Synth 8-638] synthesizing module 'median_5_sample_lmb_bram_0' [D:/Xilinx/prj/tkhtn/tkhtn.runs/synth_1/.Xil/Vivado-11420-LAPTOP-9O4O85SS/realtime/median_5_sample_lmb_bram_0_stub.vhdl:27]
+INFO: [Synth 8-256] done synthesizing module 'microblaze_0_local_memory_imp_L77RAG' (0#1) [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/synth/median_5_sample.vhd:656]
+INFO: [Synth 8-3491] module 'median_5_sample_rst_clk_wiz_1_100M_0' declared at 'D:/Xilinx/prj/tkhtn/tkhtn.runs/synth_1/.Xil/Vivado-11420-LAPTOP-9O4O85SS/realtime/median_5_sample_rst_clk_wiz_1_100M_0_stub.vhdl:5' bound to instance 'rst_clk_wiz_1_100M' of component 'median_5_sample_rst_clk_wiz_1_100M_0' [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/synth/median_5_sample.vhd:3147]
+INFO: [Synth 8-638] synthesizing module 'median_5_sample_rst_clk_wiz_1_100M_0' [D:/Xilinx/prj/tkhtn/tkhtn.runs/synth_1/.Xil/Vivado-11420-LAPTOP-9O4O85SS/realtime/median_5_sample_rst_clk_wiz_1_100M_0_stub.vhdl:21]
+INFO: [Synth 8-3491] module 'median_5_sample_xadc_wiz_0_0' declared at 'D:/Xilinx/prj/tkhtn/tkhtn.runs/synth_1/.Xil/Vivado-11420-LAPTOP-9O4O85SS/realtime/median_5_sample_xadc_wiz_0_0_stub.vhdl:5' bound to instance 'xadc_wiz_0' of component 'median_5_sample_xadc_wiz_0_0' [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/synth/median_5_sample.vhd:3160]
+INFO: [Synth 8-638] synthesizing module 'median_5_sample_xadc_wiz_0_0' [D:/Xilinx/prj/tkhtn/tkhtn.runs/synth_1/.Xil/Vivado-11420-LAPTOP-9O4O85SS/realtime/median_5_sample_xadc_wiz_0_0_stub.vhdl:40]
+INFO: [Synth 8-256] done synthesizing module 'median_5_sample' (0#1) [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/synth/median_5_sample.vhd:2313]
+INFO: [Synth 8-256] done synthesizing module 'median_5_sample_wrapper' (0#1) [D:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/hdl/median_5_sample_wrapper.vhd:29]
+WARNING: [Synth 8-7129] Port M_ACLK in module s00_couplers_imp_GVDHRF is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module s00_couplers_imp_GVDHRF is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ACLK in module s00_couplers_imp_GVDHRF is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ARESETN in module s00_couplers_imp_GVDHRF is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ACLK in module m05_couplers_imp_IEOAFA is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module m05_couplers_imp_IEOAFA is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ACLK in module m05_couplers_imp_IEOAFA is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ARESETN in module m05_couplers_imp_IEOAFA is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ACLK in module m04_couplers_imp_1SBZHZC is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module m04_couplers_imp_1SBZHZC is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ACLK in module m04_couplers_imp_1SBZHZC is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ARESETN in module m04_couplers_imp_1SBZHZC is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ACLK in module m03_couplers_imp_BJ14KG is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module m03_couplers_imp_BJ14KG is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ACLK in module m03_couplers_imp_BJ14KG is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ARESETN in module m03_couplers_imp_BJ14KG is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ACLK in module m02_couplers_imp_12UPHTA is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module m02_couplers_imp_12UPHTA is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ACLK in module m02_couplers_imp_12UPHTA is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ARESETN in module m02_couplers_imp_12UPHTA is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ACLK in module m01_couplers_imp_1FL2UYL is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module m01_couplers_imp_1FL2UYL is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ACLK in module m01_couplers_imp_1FL2UYL is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ARESETN in module m01_couplers_imp_1FL2UYL is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ACLK in module m00_couplers_imp_7VHJXV is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module m00_couplers_imp_7VHJXV is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ACLK in module m00_couplers_imp_7VHJXV is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ARESETN in module m00_couplers_imp_7VHJXV is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_ACLK in module median_5_sample_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_ARESETN in module median_5_sample_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M01_ACLK in module median_5_sample_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M01_ARESETN in module median_5_sample_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M02_ACLK in module median_5_sample_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M02_ARESETN in module median_5_sample_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M03_ACLK in module median_5_sample_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M03_ARESETN in module median_5_sample_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M04_ACLK in module median_5_sample_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M04_ARESETN in module median_5_sample_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M05_ACLK in module median_5_sample_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M05_ARESETN in module median_5_sample_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ACLK in module median_5_sample_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ARESETN in module median_5_sample_microblaze_0_axi_periph_0 is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1358.715 ; gain = 511.043
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1358.715 ; gain = 511.043
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1358.715 ; gain = 511.043
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.023 . Memory (MB): peak = 1358.715 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/ip/median_5_sample_microblaze_0_0/median_5_sample_microblaze_0_0/median_5_sample_microblaze_0_0_in_context.xdc] for cell 'median_5_sample_i/microblaze_0'
+Finished Parsing XDC File [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/ip/median_5_sample_microblaze_0_0/median_5_sample_microblaze_0_0/median_5_sample_microblaze_0_0_in_context.xdc] for cell 'median_5_sample_i/microblaze_0'
+Parsing XDC File [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/ip/median_5_sample_dlmb_v10_0/median_5_sample_dlmb_v10_0/median_5_sample_dlmb_v10_0_in_context.xdc] for cell 'median_5_sample_i/microblaze_0_local_memory/dlmb_v10'
+Finished Parsing XDC File [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/ip/median_5_sample_dlmb_v10_0/median_5_sample_dlmb_v10_0/median_5_sample_dlmb_v10_0_in_context.xdc] for cell 'median_5_sample_i/microblaze_0_local_memory/dlmb_v10'
+Parsing XDC File [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/ip/median_5_sample_ilmb_v10_0/median_5_sample_ilmb_v10_0/median_5_sample_dlmb_v10_0_in_context.xdc] for cell 'median_5_sample_i/microblaze_0_local_memory/ilmb_v10'
+Finished Parsing XDC File [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/ip/median_5_sample_ilmb_v10_0/median_5_sample_ilmb_v10_0/median_5_sample_dlmb_v10_0_in_context.xdc] for cell 'median_5_sample_i/microblaze_0_local_memory/ilmb_v10'
+Parsing XDC File [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/ip/median_5_sample_dlmb_bram_if_cntlr_0/median_5_sample_dlmb_bram_if_cntlr_0/median_5_sample_dlmb_bram_if_cntlr_0_in_context.xdc] for cell 'median_5_sample_i/microblaze_0_local_memory/dlmb_bram_if_cntlr'
+Finished Parsing XDC File [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/ip/median_5_sample_dlmb_bram_if_cntlr_0/median_5_sample_dlmb_bram_if_cntlr_0/median_5_sample_dlmb_bram_if_cntlr_0_in_context.xdc] for cell 'median_5_sample_i/microblaze_0_local_memory/dlmb_bram_if_cntlr'
+Parsing XDC File [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/ip/median_5_sample_ilmb_bram_if_cntlr_0/median_5_sample_ilmb_bram_if_cntlr_0/median_5_sample_ilmb_bram_if_cntlr_0_in_context.xdc] for cell 'median_5_sample_i/microblaze_0_local_memory/ilmb_bram_if_cntlr'
+Finished Parsing XDC File [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/ip/median_5_sample_ilmb_bram_if_cntlr_0/median_5_sample_ilmb_bram_if_cntlr_0/median_5_sample_ilmb_bram_if_cntlr_0_in_context.xdc] for cell 'median_5_sample_i/microblaze_0_local_memory/ilmb_bram_if_cntlr'
+Parsing XDC File [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/ip/median_5_sample_lmb_bram_0/median_5_sample_lmb_bram_0/median_5_sample_lmb_bram_0_in_context.xdc] for cell 'median_5_sample_i/microblaze_0_local_memory/lmb_bram'
+Finished Parsing XDC File [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/ip/median_5_sample_lmb_bram_0/median_5_sample_lmb_bram_0/median_5_sample_lmb_bram_0_in_context.xdc] for cell 'median_5_sample_i/microblaze_0_local_memory/lmb_bram'
+Parsing XDC File [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/ip/median_5_sample_mdm_1_0/median_5_sample_mdm_1_0/median_5_sample_mdm_1_0_in_context.xdc] for cell 'median_5_sample_i/mdm_1'
+Finished Parsing XDC File [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/ip/median_5_sample_mdm_1_0/median_5_sample_mdm_1_0/median_5_sample_mdm_1_0_in_context.xdc] for cell 'median_5_sample_i/mdm_1'
+Parsing XDC File [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/ip/median_5_sample_clk_wiz_1_0/median_5_sample_clk_wiz_1_0/median_5_sample_clk_wiz_1_0_in_context.xdc] for cell 'median_5_sample_i/clk_wiz_1'
+Finished Parsing XDC File [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/ip/median_5_sample_clk_wiz_1_0/median_5_sample_clk_wiz_1_0/median_5_sample_clk_wiz_1_0_in_context.xdc] for cell 'median_5_sample_i/clk_wiz_1'
+Parsing XDC File [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/ip/median_5_sample_rst_clk_wiz_1_100M_0/median_5_sample_rst_clk_wiz_1_100M_0/median_5_sample_rst_clk_wiz_1_100M_0_in_context.xdc] for cell 'median_5_sample_i/rst_clk_wiz_1_100M'
+Finished Parsing XDC File [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/ip/median_5_sample_rst_clk_wiz_1_100M_0/median_5_sample_rst_clk_wiz_1_100M_0/median_5_sample_rst_clk_wiz_1_100M_0_in_context.xdc] for cell 'median_5_sample_i/rst_clk_wiz_1_100M'
+Parsing XDC File [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/ip/median_5_sample_xbar_0/median_5_sample_xbar_0/median_5_sample_xbar_0_in_context.xdc] for cell 'median_5_sample_i/microblaze_0_axi_periph/xbar'
+Finished Parsing XDC File [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/ip/median_5_sample_xbar_0/median_5_sample_xbar_0/median_5_sample_xbar_0_in_context.xdc] for cell 'median_5_sample_i/microblaze_0_axi_periph/xbar'
+Parsing XDC File [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/ip/median_5_sample_axi_uartlite_0_0/median_5_sample_axi_uartlite_0_0/median_5_sample_axi_uartlite_0_0_in_context.xdc] for cell 'median_5_sample_i/axi_uartlite_0'
+Finished Parsing XDC File [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/ip/median_5_sample_axi_uartlite_0_0/median_5_sample_axi_uartlite_0_0/median_5_sample_axi_uartlite_0_0_in_context.xdc] for cell 'median_5_sample_i/axi_uartlite_0'
+Parsing XDC File [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/ip/median_5_sample_axi_gpio_0_0/median_5_sample_axi_gpio_0_0/median_5_sample_axi_gpio_0_0_in_context.xdc] for cell 'median_5_sample_i/axi_gpio_0'
+Finished Parsing XDC File [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/ip/median_5_sample_axi_gpio_0_0/median_5_sample_axi_gpio_0_0/median_5_sample_axi_gpio_0_0_in_context.xdc] for cell 'median_5_sample_i/axi_gpio_0'
+Parsing XDC File [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/ip/median_5_sample_xadc_wiz_0_0/median_5_sample_xadc_wiz_0_0/median_5_sample_xadc_wiz_0_0_in_context.xdc] for cell 'median_5_sample_i/xadc_wiz_0'
+Finished Parsing XDC File [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/ip/median_5_sample_xadc_wiz_0_0/median_5_sample_xadc_wiz_0_0/median_5_sample_xadc_wiz_0_0_in_context.xdc] for cell 'median_5_sample_i/xadc_wiz_0'
+Parsing XDC File [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/ip/median_5_sample_median_ip_0_0/median_5_sample_median_ip_0_0/median_5_sample_median_ip_0_0_in_context.xdc] for cell 'median_5_sample_i/median_ip_0'
+Finished Parsing XDC File [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/ip/median_5_sample_median_ip_0_0/median_5_sample_median_ip_0_0/median_5_sample_median_ip_0_0_in_context.xdc] for cell 'median_5_sample_i/median_ip_0'
+Parsing XDC File [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/ip/median_5_sample_axi_timer_0_0/median_5_sample_axi_timer_0_0/median_5_sample_axi_timer_0_0_in_context.xdc] for cell 'median_5_sample_i/axi_timer_0'
+Finished Parsing XDC File [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/ip/median_5_sample_axi_timer_0_0/median_5_sample_axi_timer_0_0/median_5_sample_axi_timer_0_0_in_context.xdc] for cell 'median_5_sample_i/axi_timer_0'
+Parsing XDC File [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/ip/median_5_sample_axi_gpio_1_0/median_5_sample_axi_gpio_1_0/median_5_sample_axi_gpio_1_0_in_context.xdc] for cell 'median_5_sample_i/axi_gpio_1'
+Finished Parsing XDC File [d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/ip/median_5_sample_axi_gpio_1_0/median_5_sample_axi_gpio_1_0/median_5_sample_axi_gpio_1_0_in_context.xdc] for cell 'median_5_sample_i/axi_gpio_1'
+Parsing XDC File [D:/Xilinx/prj/tkhtn/tkhtn.srcs/constrs_1/new/pin.xdc]
+Finished Parsing XDC File [D:/Xilinx/prj/tkhtn/tkhtn.srcs/constrs_1/new/pin.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [D:/Xilinx/prj/tkhtn/tkhtn.srcs/constrs_1/new/pin.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/median_5_sample_wrapper_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/median_5_sample_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [D:/Xilinx/prj/tkhtn/tkhtn.runs/synth_1/dont_touch.xdc]
+Finished Parsing XDC File [D:/Xilinx/prj/tkhtn/tkhtn.runs/synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1376.309 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 1376.309 ; gain = 0.000
+WARNING: [Timing 38-316] Clock period '20.000' specified during out-of-context synthesis of instance 'median_5_sample_i/microblaze_0_local_memory/lmb_bram' at clock pin 'clka' is different from the actual clock period '10.000', this can lead to different synthesis results.
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [D:/Xilinx/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:13 ; elapsed = 00:00:15 . Memory (MB): peak = 1376.309 ; gain = 528.637
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35ticsg324-1L
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:13 ; elapsed = 00:00:15 . Memory (MB): peak = 1376.309 ; gain = 528.637
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property IO_BUFFER_TYPE = NONE for sys_clock. (constraint file  d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/ip/median_5_sample_clk_wiz_1_0/median_5_sample_clk_wiz_1_0/median_5_sample_clk_wiz_1_0_in_context.xdc, line 3).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for sys_clock. (constraint file  d:/Xilinx/prj/tkhtn/tkhtn.gen/sources_1/bd/median_5_sample/ip/median_5_sample_clk_wiz_1_0/median_5_sample_clk_wiz_1_0/median_5_sample_clk_wiz_1_0_in_context.xdc, line 4).
+Applied set_property KEEP_HIERARCHY = SOFT for median_5_sample_i. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for median_5_sample_i/microblaze_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for median_5_sample_i/microblaze_0_local_memory/dlmb_v10. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for median_5_sample_i/microblaze_0_local_memory/ilmb_v10. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for median_5_sample_i/microblaze_0_local_memory/dlmb_bram_if_cntlr. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for median_5_sample_i/microblaze_0_local_memory/ilmb_bram_if_cntlr. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for median_5_sample_i/microblaze_0_local_memory/lmb_bram. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for median_5_sample_i/mdm_1. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for median_5_sample_i/clk_wiz_1. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for median_5_sample_i/rst_clk_wiz_1_100M. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for median_5_sample_i/microblaze_0_axi_periph/xbar. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for median_5_sample_i/microblaze_0_axi_periph. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for median_5_sample_i/axi_uartlite_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for median_5_sample_i/axi_gpio_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for median_5_sample_i/xadc_wiz_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for median_5_sample_i/median_ip_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for median_5_sample_i/axi_timer_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for median_5_sample_i/axi_gpio_1. (constraint file  auto generated constraint).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:13 ; elapsed = 00:00:15 . Memory (MB): peak = 1376.309 ; gain = 528.637
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:13 ; elapsed = 00:00:15 . Memory (MB): peak = 1376.309 ; gain = 528.637
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-7129] Port M00_ACLK in module median_5_sample_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_ARESETN in module median_5_sample_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M01_ACLK in module median_5_sample_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M01_ARESETN in module median_5_sample_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M02_ACLK in module median_5_sample_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M02_ARESETN in module median_5_sample_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M03_ACLK in module median_5_sample_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M03_ARESETN in module median_5_sample_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M04_ACLK in module median_5_sample_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M04_ARESETN in module median_5_sample_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M05_ACLK in module median_5_sample_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M05_ARESETN in module median_5_sample_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ACLK in module median_5_sample_microblaze_0_axi_periph_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ARESETN in module median_5_sample_microblaze_0_axi_periph_0 is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:15 ; elapsed = 00:00:17 . Memory (MB): peak = 1376.309 ; gain = 528.637
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 1376.309 ; gain = 528.637
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 1376.309 ; gain = 528.637
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 1376.309 ; gain = 528.637
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:24 ; elapsed = 00:00:27 . Memory (MB): peak = 1376.309 ; gain = 528.637
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:24 ; elapsed = 00:00:27 . Memory (MB): peak = 1376.309 ; gain = 528.637
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:24 ; elapsed = 00:00:27 . Memory (MB): peak = 1376.309 ; gain = 528.637
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:24 ; elapsed = 00:00:27 . Memory (MB): peak = 1376.309 ; gain = 528.637
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:24 ; elapsed = 00:00:27 . Memory (MB): peak = 1376.309 ; gain = 528.637
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:24 ; elapsed = 00:00:27 . Memory (MB): peak = 1376.309 ; gain = 528.637
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+-------------------------------------+----------+
+|      |BlackBox name                        |Instances |
++------+-------------------------------------+----------+
+|1     |median_5_sample_xbar_0               |         1|
+|2     |median_5_sample_axi_gpio_0_0         |         1|
+|3     |median_5_sample_axi_gpio_1_0         |         1|
+|4     |median_5_sample_axi_timer_0_0        |         1|
+|5     |median_5_sample_axi_uartlite_0_0     |         1|
+|6     |median_5_sample_clk_wiz_1_0          |         1|
+|7     |median_5_sample_mdm_1_0              |         1|
+|8     |median_5_sample_median_ip_0_0        |         1|
+|9     |median_5_sample_microblaze_0_0       |         1|
+|10    |median_5_sample_rst_clk_wiz_1_100M_0 |         1|
+|11    |median_5_sample_xadc_wiz_0_0         |         1|
+|12    |median_5_sample_dlmb_bram_if_cntlr_0 |         1|
+|13    |median_5_sample_dlmb_v10_0           |         1|
+|14    |median_5_sample_ilmb_bram_if_cntlr_0 |         1|
+|15    |median_5_sample_ilmb_v10_0           |         1|
+|16    |median_5_sample_lmb_bram_0           |         1|
++------+-------------------------------------+----------+
+
+Report Cell Usage: 
++------+------------------------------------------+------+
+|      |Cell                                      |Count |
++------+------------------------------------------+------+
+|1     |median_5_sample_axi_gpio_0_0_bbox         |     1|
+|2     |median_5_sample_axi_gpio_1_0_bbox         |     1|
+|3     |median_5_sample_axi_timer_0_0_bbox        |     1|
+|4     |median_5_sample_axi_uartlite_0_0_bbox     |     1|
+|5     |median_5_sample_clk_wiz_1_0_bbox          |     1|
+|6     |median_5_sample_dlmb_bram_if_cntlr_0_bbox |     1|
+|7     |median_5_sample_dlmb_v10_0_bbox           |     1|
+|8     |median_5_sample_ilmb_bram_if_cntlr_0_bbox |     1|
+|9     |median_5_sample_ilmb_v10_0_bbox           |     1|
+|10    |median_5_sample_lmb_bram_0_bbox           |     1|
+|11    |median_5_sample_mdm_1_0_bbox              |     1|
+|12    |median_5_sample_median_ip_0_0_bbox        |     1|
+|13    |median_5_sample_microblaze_0_0_bbox       |     1|
+|14    |median_5_sample_rst_clk_wiz_1_100M_0_bbox |     1|
+|15    |median_5_sample_xadc_wiz_0_0_bbox         |     1|
+|16    |median_5_sample_xbar_0_bbox               |     1|
+|17    |IBUF                                      |     9|
+|18    |OBUF                                      |     6|
++------+------------------------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:24 ; elapsed = 00:00:27 . Memory (MB): peak = 1376.309 ; gain = 528.637
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 15 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:17 ; elapsed = 00:00:25 . Memory (MB): peak = 1376.309 ; gain = 511.043
+Synthesis Optimization Complete : Time (s): cpu = 00:00:25 ; elapsed = 00:00:27 . Memory (MB): peak = 1376.309 ; gain = 528.637
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.019 . Memory (MB): peak = 1377.094 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1383.707 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete, checksum: 51916d34
+INFO: [Common 17-83] Releasing license: Synthesis
+79 Infos, 58 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:30 ; elapsed = 00:00:33 . Memory (MB): peak = 1383.707 ; gain = 915.383
+INFO: [Common 17-1381] The checkpoint 'D:/Xilinx/prj/tkhtn/tkhtn.runs/synth_1/median_5_sample_wrapper.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file median_5_sample_wrapper_utilization_synth.rpt -pb median_5_sample_wrapper_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Fri Dec 25 12:03:57 2026...

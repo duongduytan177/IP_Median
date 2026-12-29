@@ -1,0 +1,7 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../tkhtn.srcs/sources_1/new/median_core.vhd" \
+"../../../../tkhtn.srcs/sim_1/new/tb_median_core.vhd" \
+
+# Do not sort compile order
+nosort

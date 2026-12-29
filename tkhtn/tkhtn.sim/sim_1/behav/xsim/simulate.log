@@ -1,0 +1,23 @@
+Time resolution is 1 ps
+Note: --- Tang dan
+Time: 25 ns  Iteration: 0  Process: /tb_median_core/stim  File: D:/Xilinx/prj/tkhtn/tkhtn.srcs/sim_1/new/tb_median_core.vhd
+Note: OK  n=5  median=30
+Time: 225 ns  Iteration: 0  Process: /tb_median_core/stim  File: D:/Xilinx/prj/tkhtn/tkhtn.srcs/sim_1/new/tb_median_core.vhd
+Note: OK  n=6  median=40
+Time: 265 ns  Iteration: 0  Process: /tb_median_core/stim  File: D:/Xilinx/prj/tkhtn/tkhtn.srcs/sim_1/new/tb_median_core.vhd
+Note: --- Giam dan
+Time: 295 ns  Iteration: 0  Process: /tb_median_core/stim  File: D:/Xilinx/prj/tkhtn/tkhtn.srcs/sim_1/new/tb_median_core.vhd
+Note: OK  n=5  median=100
+Time: 495 ns  Iteration: 0  Process: /tb_median_core/stim  File: D:/Xilinx/prj/tkhtn/tkhtn.srcs/sim_1/new/tb_median_core.vhd
+Note: --- Co nhieu dot bien (gai)
+Time: 525 ns  Iteration: 0  Process: /tb_median_core/stim  File: D:/Xilinx/prj/tkhtn/tkhtn.srcs/sim_1/new/tb_median_core.vhd
+Note: OK  n=5  median=21
+Time: 725 ns  Iteration: 0  Process: /tb_median_core/stim  File: D:/Xilinx/prj/tkhtn/tkhtn.srcs/sim_1/new/tb_median_core.vhd
+Note: OK  n=6  median=21
+Time: 765 ns  Iteration: 0  Process: /tb_median_core/stim  File: D:/Xilinx/prj/tkhtn/tkhtn.srcs/sim_1/new/tb_median_core.vhd
+Note: OK  n=7  median=22
+Time: 805 ns  Iteration: 0  Process: /tb_median_core/stim  File: D:/Xilinx/prj/tkhtn/tkhtn.srcs/sim_1/new/tb_median_core.vhd
+Note: OK  n=8  median=22
+Time: 845 ns  Iteration: 0  Process: /tb_median_core/stim  File: D:/Xilinx/prj/tkhtn/tkhtn.srcs/sim_1/new/tb_median_core.vhd
+Note: --- Trung nhau
+Time: 875 ns  Iteration: 0  Process: /tb_median_core/stim  File: D:/Xilinx/prj/tkhtn/tkhtn.srcs/sim_1/new/tb_median_core.vhd
